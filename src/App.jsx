@@ -28,9 +28,9 @@ function App() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50 flex flex-col">
-      <header className="bg-pink-600 text-white p-4">
-        <h1 className="text-2xl font-bold text-center"> Recipe Ideas</h1>
+    <div className="min-h-screen bg-yellow-50 flex flex-col">
+      <header className="bg-gray-100 text-gray-800 p-4 shadow">
+        <h1 className="text-2xl font-bold text-center">Recipe Ideas</h1>
         <p className="text-center text-sm opacity-90">
           Search recipes by ingredient using TheMealDB API + Gemini AI
         </p>
@@ -46,11 +46,11 @@ function App() {
             onKeyDown={(e) => {
               if (e.key === "Enter") fetchRecipes();
             }}
-            className="border rounded-lg p-2 w-2/3 md:w-1/2"
+            className="border border-gray-300 rounded-lg p-2 w-2/3 md:w-1/2 bg-white"
           />
           <button
             onClick={fetchRecipes}
-            className="bg-pink-600 text-white px-4 py-2 rounded-lg hover:bg-pink-700"
+            className="bg-yellow-400 text-gray-900 px-4 py-2 rounded-lg hover:bg-yellow-500"
           >
             Search
           </button>
@@ -82,7 +82,7 @@ function App() {
         />
       )}
 
-      <footer className="bg-gray-100 text-xs p-3 text-center">
+      <footer className="bg-gray-100 text-xs p-3 text-center text-gray-700">
         Built with React + Tailwind + Gemini • Data from TheMealDB
       </footer>
     </div>

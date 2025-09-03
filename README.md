@@ -1,36 +1,35 @@
 
-# 🍳 Recipe Ideas with AI (Assignment - Aganitha)
+#  Recipe Ideas with AI (Assignment - Aganitha)
 
 This project is a **Recipe Finder Web Application** built as part of the Aganitha Take-Home UI Challenge.  
 It integrates both **TheMealDB API** (for structured recipe data) and **Google Gemini API** (for AI-powered recipe generation and enhancements).
 
 ---
 
-## ✨ Features
+##  Features
 
-- 🔎 **Ingredient-based Search**  
+-  **Ingredient-based Search**  
   Enter available ingredients and fetch matching recipes from **TheMealDB API**.
 
-- 📖 **Recipe Details**  
+- **Recipe Details**  
   View instructions, ingredients, and meal category in a clean, responsive UI.
 
-- 🤖 **AI-Powered Enhancements (Gemini API)**  
+-  **AI-Powered Enhancements (Gemini API)**  
   - Generate **custom recipes** from user prompts.  
   - Suggest **substitutions** (e.g., vegetarian or gluten-free alternatives).  
   - Simplify cooking steps into **easy-to-follow instructions**.
 
-- 💾 **Favorites** (localStorage)  
-  Save your favorite recipes to revisit later.
 
-- 📱 **Responsive UI**  
+
+-  **Responsive UI**  
   Built with **React + Tailwind CSS**, ensuring a smooth experience across devices.
 
-- ⚡ **Fast Development & Build**  
+-  **Fast Development & Build**  
   Powered by **Vite** for blazing-fast development.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Frontend Framework:** React 19 (via Vite)  
 - **Styling:** Tailwind CSS + Tailwind Typography  
@@ -42,7 +41,35 @@ It integrates both **TheMealDB API** (for structured recipe data) and **Google G
 - **Linting:** ESLint  
 - **Deployment:** Vercel / Netlify (recommended)  
 
+1.Clone the Repo
+
+2. Install dependencies
+npm install
+
+3. Setup environment variables
+
+Create a .env file in the root directory:
+
+VITE_GEMINI_API_KEY=your_google_gemini_api_key_here
+
+4. Run the development server
+npm run dev
+
+5. Build for production
+npm run build
+npm run preview
+
+🧑‍🍳 Usage
+
+Enter ingredients in the search bar → recipes fetched from TheMealDB.
+
+Click a recipe card → view full recipe details.
+
+Ask Gemini AI to:
+
+Generate new recipe ideas
 
 
-## 📂 Project Structure
+**Note:
 
+I am pushing my gemini api key and all env for your convinence
